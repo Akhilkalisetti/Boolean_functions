@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Boolean Functions Table</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Boolean Functions </h1>
+    <p>click inputs and see the outputs in the table</p>
+  </header>
+
+  <main>
+    <table>
+      <thead>
+        <tr>
+          <th>Gate</th>
+          <th>Input A</th>
+          <th>Input B</th>
+          <th>Output</th>
+        </tr>
+      </thead>
+      <tbody>
+        <!-- AND Gate -->
+        <tr>
+          <td>AND</td>
+          <td><input type="checkbox" id="andA"></td>
+          <td><input type="checkbox" id="andB"></td>
+          <td><span id="andResult">0</span></td>
+        </tr>
+
+        <!-- OR Gate -->
+        <tr>
+          <td>OR</td>
+          <td><input type="checkbox" id="orA"></td>
+          <td><input type="checkbox" id="orB"></td>
+          <td><span id="orResult">0</span></td>
+        </tr>
+
+        <!-- NOT Gate -->
+        <tr>
+          <td>NOT</td>
+          <td><input type="checkbox" id="notA"></td>
+          <td>—</td>
+          <td><span id="notResult">1</span></td>
+        </tr>
+      </tbody>
+    </table>
+  </main>
+
+  <footer>
+    <p> </p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
